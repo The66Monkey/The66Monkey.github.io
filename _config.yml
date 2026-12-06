@@ -19,6 +19,7 @@
 # in the templates via {{ site.myvariable }}.
 
 title: Decent Into Debian 🐧
+author: The66Monkey
 description: >- # this means to ignore newlines until "baseurl:"
   A wandering story of kernels, cables, distros, and the strange joy of making the universe compile.
 baseurl: "" # leave empty if the site is at https://The66Monkey.github.io
