@@ -1,3 +1,6 @@
+---
+excerpt: "Running DeepSeek locally in VS Codium and reassigning GPU workloads to fit a larger model."
+---
 ## DeepSeek on Battlemage Through VS Codium
 
 Running DeepSeek locally inside VS Codium made sense for one simple reason: it removes token limits, avoids external dependencies, and paired with a de‑telemetrized editor like Codium, it provides a fully offline coding assistant with none of the usual data collection overhead.

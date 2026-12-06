@@ -15,6 +15,9 @@ A running list of posts about gaming on Linux. How we get out working, and if it
         {{ post.title | escape }}
       </a>
     </h3>
+    {%- if site.show_excerpts -%}
+      {{ post.excerpt | markdownify }}
+    {%- endif -%}
   </li>
   {%- endfor -%}
 </ul>

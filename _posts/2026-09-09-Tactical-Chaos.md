@@ -1,5 +1,6 @@
 ---
 layout: post
+excerpt: "A look at tactical shooters, from their early classics to the flawed games keeping the genre alive."
 title: "Tactical shooting"
 date: 2026-09-09
 categories: [linux-gaming]

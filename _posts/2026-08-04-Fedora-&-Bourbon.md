@@ -1,3 +1,6 @@
+---
+excerpt: "Choosing Fedora for a daily workstation while keeping Debian for servers and infrastructure."
+---
 # Pairing a modern coumputer with a distro.
 
 Some people drink whiskey like it’s a religion. Aged in oak, stored underground, blessed by a Scottish wizard — anything less is heresy. Same energy as the Arch crowd who think you should build your distro from primordial source code and document your suffering on the forums.

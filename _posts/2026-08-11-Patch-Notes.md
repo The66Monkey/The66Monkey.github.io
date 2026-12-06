@@ -1,3 +1,6 @@
+---
+excerpt: "A satirical set of patch notes for reality."
+---
 # Reality™ v13.8.42
 
 ## General

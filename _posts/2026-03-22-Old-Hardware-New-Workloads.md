@@ -1,3 +1,6 @@
+---
+excerpt: "Putting two GPUs to work in a 2016 Z270 system for different workloads."
+---
 
 ## **Dual GPUs on a 2016 Z270 Board: Old Hardware, New Workloads**
 

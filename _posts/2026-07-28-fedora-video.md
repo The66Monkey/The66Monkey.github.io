@@ -1,3 +1,6 @@
+---
+excerpt: "Restoring video playback on Fedora by building FFmpeg and mpv."
+---
 # Fixing video playback on Fedora: building FFmpeg and mpv
 
 Fedora installs cleanly, but modern video formats don’t decode out of the box. HEVC files open with audio only, H.264 behaves inconsistently, and AAC doesn’t load. It doesn’t matter which player you try or how you install it — system packages and Flatpaks behave the same. After rebuilding mpv and getting identical results, the next step was checking the codec layer directly.

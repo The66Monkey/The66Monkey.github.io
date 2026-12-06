@@ -1,3 +1,6 @@
+---
+excerpt: "Self-hosting RustDesk and finding a way to reach a machine with a changing IP address."
+---
 # Teh Internet
 
 RustDesk tightened its public infrastructure recently. After botnet abuse and automated scanning, the public relay now requires login, and that finally pushed me to set up my own server. RustDesk’s backend is small: HBBS for ID resolution and HBBR for the relay. I deployed both on the garage machine, opened the ports, and pointed a dynamic DNS hostname at it. With that in place, the kiosk can ignore the public servers entirely.

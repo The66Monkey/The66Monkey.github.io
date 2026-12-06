@@ -1,5 +1,6 @@
 ---
 layout: post
+excerpt: "Why Rexxar's journey in Warcraft III's The Founding of Durotar still feels like a great adventure."
 title: "Good Fantasy"
 date: 2026-10-27
 categories: [linux-gaming]

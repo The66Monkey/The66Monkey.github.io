@@ -1,3 +1,6 @@
+---
+excerpt: "Setting up Wi-Fi and Bluetooth for the Intel AX200 after reinstalling Debian."
+---
 
 ## Post-Reinstall Setup for Wi-Fi & Bluetooth **ASUS PCE-AX3000** (Intel AX200 chipset) 
 

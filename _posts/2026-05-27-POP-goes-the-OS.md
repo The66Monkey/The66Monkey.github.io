@@ -1,3 +1,6 @@
+---
+excerpt: "Leaving Linux Mint behind and exploring Pop!_OS after a few desktop frustrations."
+---
 # Distro hopping like a Wallaby
 
 To quote Kiss "These are my people and this is my crowd"

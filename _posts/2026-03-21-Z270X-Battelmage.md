@@ -1,3 +1,6 @@
+---
+excerpt: "Getting an Intel Battlemage GPU working on an older Z270 Linux system."
+---
 ## **The trials and tribulations of upgrading an old computer with Battlemage**
 
 Getting Intel’s new Battlemage GPU running smoothly on Linux turned out to be a mix of firmware archaeology, and a few strange quirks.

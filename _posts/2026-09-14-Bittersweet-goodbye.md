@@ -1,3 +1,6 @@
+---
+excerpt: "Saying goodbye to an old PC and reflecting on the Battlemage GPU that helped it shine."
+---
 # To everything - turn, turn, turn
 
 So, I sold my old rig. The one I wrote about in the Z270X-Battlemage post.

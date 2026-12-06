@@ -1,3 +1,6 @@
+---
+excerpt: "Thoughts on AI-enabled hacking, accountability and building a security toolkit to learn."
+---
 # This is War
 
 "Never confuse ethics and legallity, it puts you in a subserviant relationship to society."

@@ -1,3 +1,6 @@
+---
+excerpt: "Why AI-assisted coding still needs understanding, testing and professional responsibility."
+---
 # AI‑Assisted Coding: Why “Vibes” Don’t Ship Software
 
 There ain’t no fucking vibe in professional software development.

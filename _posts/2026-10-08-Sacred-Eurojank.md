@@ -1,5 +1,6 @@
 ---
 layout: post
+excerpt: "Revisiting Sacred Gold and comparing its old-school adventure with Diablo II."
 title: "Sacred Eurojank"
 date: 2026-10-08
 categories: [linux-gaming]

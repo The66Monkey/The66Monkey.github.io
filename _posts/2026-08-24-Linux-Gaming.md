@@ -1,5 +1,6 @@
 ---
 layout: post
+excerpt: "S.T.A.L.K.E.R. 2 and the gap between the Zone I hoped for and the game I played."
 title: "S.T.A.L.K.E.R. 2: Heart of Chornobyl"
 date: 2026-08-24
 categories: [linux-gaming]

@@ -1,3 +1,6 @@
+---
+excerpt: "Installing a persistent Linux system on a USB drive without touching the laptop's internal disk."
+---
 # USB Linux: your system, in your pocket!
 
 I needed a Linux environment for my laptop that didn’t touch my main drive and didn’t forget everything every reboot. That shouldn’t be a big ask in 2026, but here we are.

@@ -1,5 +1,6 @@
 ---
 layout: post
+excerpt: "Why BioShock 2 stands out from the rest of the series."
 title: "Under the sea"
 date: 2026-09-10
 categories: [linux-gaming]

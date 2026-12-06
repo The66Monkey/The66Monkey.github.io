@@ -1,5 +1,6 @@
 ---
 layout: post
+excerpt: "Turning a locked-down ZTE Axon 7 into a portable Wi-Fi scouting device with Termux."
 title: "ZTE_Scout: Field Recon from a Locked Core"
 date: 2025-07-03
 categories: [projects, tools, hardware, termux, security]

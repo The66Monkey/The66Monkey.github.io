@@ -1,5 +1,6 @@
 ---
 layout: post
+excerpt: "Writing and editing books, and the challenge of bringing a story to its readers."
 title: "Writing Books"
 date: 2026-10-06
 categories: [linux-gaming]

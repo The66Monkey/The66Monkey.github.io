@@ -1,5 +1,6 @@
 ---
 layout: post
+excerpt: "A Bash traffic limiter for controlling one machine's network usage."
 title: "Building a Traffic Limiter in Bash"
 date: 2025-06-29
 categories: [linux, bash, scripting]

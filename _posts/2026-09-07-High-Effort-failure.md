@@ -1,5 +1,6 @@
 ---
 layout: post
+excerpt: "Star Wars Outlaws runs on Linux, but its design does not live up to its production values."
 title: "Linux and SWO"
 date: 2026-09-07
 categories: [linux-gaming]
